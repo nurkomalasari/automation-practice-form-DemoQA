@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <DataFileEntity>
    <description></description>
-   <name>dataform</name>
+   <name>data_EmailtidakValid (1)</name>
    <tag></tag>
    <connectionProperties/>
    <containsHeaders>true</containsHeaders>
    <csvSeperator></csvSeperator>
-   <dataFileGUID>c4c6eea9-6208-4228-90e2-cf97b9495306</dataFileGUID>
-   <dataSourceUrl>C:\Users\NurKomalaSari\Katalon Studio\automation-practice-form-DemoQA\Data Files\DataDriven_Form_Test.xlsx</dataSourceUrl>
+   <dataFileGUID>0a5a7f8d-8c56-4053-8e89-2f722c369f6a</dataFileGUID>
+   <dataSourceUrl>C:\Users\NurKomalaSari\Katalon Studio\automation-practice-form-DemoQA\Data Files\data_emailTidakValid.xlsx</dataSourceUrl>
    <driver>ExcelFile</driver>
    <isInternalPath>false</isInternalPath>
    <query></query>
